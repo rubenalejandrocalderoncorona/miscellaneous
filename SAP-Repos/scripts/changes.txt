@@ -173,6 +173,11 @@ Line: 15
 Old: GCS OSD Correlated Events
 New: GCID OSD Correlated Events
 ---
+File: ../gcs-alerting-fm/GCS-OSD/HEC_hardware_DIMM_issues.yaml
+Line: 15
+Old: GCS OSD Compute
+New: GCID OSD Compute
+---
 File: ../gcs-alerting-fm/GCS-OSD/network_signals_13.yaml
 Line: 15
 Old: GCS OSD Compute
@@ -193,7 +198,17 @@ Line: 15
 Old: GCS OSD Compute
 New: GCID OSD Compute
 ---
+File: ../gcs-alerting-fm/GCS-OSD/NFS_not_responsive.yaml
+Line: 15
+Old: GCS OSD Correlated Events
+New: GCID OSD Correlated Events
+---
 File: ../gcs-alerting-fm/GCS-OSD/hardware_issues.yaml
+Line: 15
+Old: GCS OSD Compute
+New: GCID OSD Compute
+---
+File: ../gcs-alerting-fm/GCS-OSD/host_disconnected_vcenter.yaml
 Line: 15
 Old: GCS OSD Compute
 New: GCID OSD Compute
@@ -287,6 +302,11 @@ File: ../gcs-alerting-fm/GCS-OSD/Azure_ABAP_ECS.yaml
 Line: 15
 Old: GCS OSD Azure
 New: GCID OSD Azure
+---
+File: ../gcs-alerting-fm/GCS-OSD/BTP_VM_Creation_Failures.yaml
+Line: 15
+Old: GCS OSD Compute
+New: GCID OSD Compute
 ---
 File: ../gcs-alerting-fm/GCS-OSD/OCUM_Storage_Failover.yaml
 Line: 15
